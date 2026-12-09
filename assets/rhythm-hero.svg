@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168">
+  <title>Rhythm Hero — abstract cover</title>
+  <defs>
+    <pattern id="beats" width="40" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0v28M0 0h40" stroke="#eee9dd" stroke-opacity=".3" fill="none"/>
+    </pattern>
+  </defs>
+  <path fill="#242a32" d="M0 0h960v168H0z"/>
+  <path fill="url(#beats)" d="M0 0h960v168H0z"/>
+  <path fill="#bf4936" d="M52 79h27v10H52zm54-9h27v28h-27zm54-18h27v64h-27zm54 13h27v38h-27zm54 14h27v10h-27zm54-25h27v60h-27zm54-30h27v120h-27zm54-14h27v148h-27zm54 31h27v86h-27zm54 20h27v46h-27zm54 18h27v10h-27zm54-17h27v44h-27zm54-23h27v90h-27zm54 13h27v64h-27zm54 18h27v28h-27zm54 9h27v10h-27z"/>
+  <path fill="none" stroke="#eee9dd" stroke-width="2.5" d="M26 84h113l34-13 54 13h108l54-28 54 71 54-57 54 14h108l54-27 54 27h167"/>
+  <g fill="#eee9dd">
+    <circle cx="173" cy="71" r="4"/><circle cx="389" cy="56" r="4"/>
+    <circle cx="443" cy="127" r="4"/><circle cx="497" cy="70" r="4"/>
+    <circle cx="713" cy="57" r="4"/>
+  </g>
+</svg>
