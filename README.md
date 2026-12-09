@@ -5,26 +5,6 @@ I'm a Telecommunications Engineer with a background in AV technology, innovation
 
 ---
 
-```mermaid
-flowchart TD
-    A[Engineering & creativity] --> B[Technical projects]
-    A --> C[Game design]
-    B --> D[MIRA]
-    B --> E[Hal4Home]
-    C --> F[Turn Over]
-    C --> G[Rhythm Hero]
-    H[AI-assisted workflows] -.-> B
-    H -.-> C
-    classDef tech fill:#174b62,stroke:#478ba4,color:#fff;
-    classDef art fill:#57416d,stroke:#a18ab9,color:#fff;
-    classDef core fill:#344454,stroke:#8395a7,color:#fff;
-    class B,D,E tech;
-    class C,F,G art;
-    class A,H core;
-```
-
----
-
 ## Engineering with purpose
 
 I'm interested in building technology that solves real problems. My personal projects explore areas such as accessibility, intelligent systems and privacy.
