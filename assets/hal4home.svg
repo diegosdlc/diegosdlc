@@ -1,22 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92">
   <title>Hal4Home — abstract cover</title>
   <defs>
     <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
       <path d="M0 0h16M0 0v16" fill="none" stroke="#242a32" stroke-opacity=".44"/>
     </pattern>
-    <clipPath id="plate"><path d="M0 0h960v168H0z"/></clipPath>
   </defs>
-  <g clip-path="url(#plate)">
-    <path fill="#bf4936" d="M0 0h960v168H0z"/>
-    <path fill="url(#grid)" d="M0 0h960v168H0z"/>
-    <g fill="none" stroke="#eee9dd" stroke-width="2">
-      <path d="M-65 169V-49h534v218M-15 169V-17h452v186M34 169V13h371v156M83 169V44h290v125M132 169V75h209v94M182 169v-64h127v64"/>
-      <path d="M462 25h472m-472 118h472" stroke-opacity=".66" stroke-dasharray="2 5"/>
-    </g>
-    <path fill="#242a32" d="M462 42h472v84H462z"/>
-    <path fill="#eee9dd" d="M462 42h104v84H462z"/>
-    <path fill="#bf4936" d="M566 56h118v56H566z"/>
-    <path fill="#eee9dd" d="M684 70h113v28H684zM797 82h111v4H797z"/>
-    <circle cx="913" cy="84" r="5" fill="#bf4936"/>
+  <path fill="#bf4936" d="M0 0h960v92H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v92H0z"/>
+  <g fill="none" stroke="#eee9dd" stroke-width="1.7">
+    <path d="M18 94V-11h411V94M66 94V9h332v85M114 94V29h253v65M162 94V49h174v45M210 94V69h95v25"/>
+    <path d="M462 12h472m-472 68h472" stroke-opacity=".66" stroke-dasharray="2 5"/>
   </g>
+  <path fill="#242a32" d="M462 23h472v46H462z"/>
+  <path fill="#eee9dd" d="M462 23h104v46H462z"/>
+  <path fill="#bf4936" d="M566 31h118v30H566z"/>
+  <path fill="#eee9dd" d="M684 38h113v16H684zM797 45h111v2H797z"/>
+  <circle cx="913" cy="46" r="4" fill="#bf4936"/>
 </svg>

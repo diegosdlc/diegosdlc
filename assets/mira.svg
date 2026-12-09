@@ -1,24 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92">
   <title>MIRA — abstract cover</title>
   <defs>
     <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".85" fill="#242a32"/>
+      <circle cx="1" cy="1" r=".75" fill="#242a32"/>
     </pattern>
-    <clipPath id="plate"><path d="M0 0h960v168H0z"/></clipPath>
-    <clipPath id="ribbon"><path d="M0 56h960v56H0z"/></clipPath>
+    <clipPath id="ribbon"><rect y="30" width="960" height="32"/></clipPath>
     <g id="rings" fill="none">
-      <circle cx="535" cy="84" r="29"/><circle cx="535" cy="84" r="53"/>
-      <circle cx="535" cy="84" r="77"/><circle cx="535" cy="84" r="101"/>
-      <circle cx="535" cy="84" r="125"/><circle cx="535" cy="84" r="149"/>
+      <circle cx="535" cy="46" r="20"/><circle cx="535" cy="46" r="38"/>
+      <circle cx="535" cy="46" r="56"/><circle cx="535" cy="46" r="74"/>
+      <circle cx="535" cy="46" r="92"/><circle cx="535" cy="46" r="110"/>
     </g>
   </defs>
-  <g clip-path="url(#plate)">
-    <path fill="#eee9dd" d="M0 0h960v168H0z"/>
-    <path fill="url(#dots)" opacity=".26" d="M26 21h216v126H26zm692 0h216v126H718z"/>
-    <use href="#rings" stroke="#242a32" stroke-width="2.1"/>
-    <path fill="#242a32" d="M0 56h960v56H0z"/>
-    <use href="#rings" clip-path="url(#ribbon)" stroke="#eee9dd" stroke-width="2.1"/>
-    <path d="M26 84h354m310 0h244" stroke="#eee9dd" stroke-dasharray="1 6" opacity=".7"/>
-    <circle cx="535" cy="84" r="12" fill="#bf4936"/>
-  </g>
+  <path fill="#eee9dd" d="M0 0h960v92H0z"/>
+  <path fill="url(#dots)" opacity=".26" d="M26 11h216v70H26zm692 0h216v70H718z"/>
+  <use href="#rings" stroke="#242a32" stroke-width="1.7"/>
+  <path fill="#242a32" d="M0 30h960v32H0z"/>
+  <use href="#rings" clip-path="url(#ribbon)" stroke="#eee9dd" stroke-width="1.7"/>
+  <path d="M26 46h385m248 0h275" stroke="#eee9dd" stroke-dasharray="1 6" opacity=".7"/>
+  <circle cx="535" cy="46" r="8" fill="#bf4936"/>
 </svg>

@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92">
   <title>Turn Over — abstract cover</title>
   <defs>
-    <pattern id="board" width="76" height="76" patternUnits="userSpaceOnUse" patternTransform="rotate(-32 400 84)">
-      <path fill="#242a32" d="M0 0h38v38H0zm38 38h38v38H38z"/>
+    <pattern id="board" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(-32 400 46)">
+      <path fill="#242a32" d="M0 0h28v28H0zm28 28h28v28H28z"/>
     </pattern>
     <pattern id="screen" width="6" height="6" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r=".85" fill="#242a32"/>
+      <circle cx="1" cy="1" r=".75" fill="#242a32"/>
     </pattern>
   </defs>
-  <path fill="#eee9dd" d="M0 0h960v168H0z"/>
-  <path fill="url(#board)" d="M40 0h608L379 168H40z"/>
-  <path fill="#bf4936" d="M562 0h66L359 168h-66z"/>
-  <path fill="url(#screen)" opacity=".46" d="M735 0h225v168H466z"/>
-  <path d="M0 0h40v168H0z" fill="#242a32"/>
-  <path d="M679 0 410 168M897 25h30m-15-15v30" fill="none" stroke="#242a32" stroke-width="2"/>
-  <path d="M731 119h196m-56-20 56 20-56 20" fill="none" stroke="#242a32" stroke-width="2"/>
+  <path fill="#eee9dd" d="M0 0h960v92H0z"/>
+  <path fill="url(#board)" d="M36 0h584L473 92H36z"/>
+  <path fill="#bf4936" d="M552 0h54L459 92h-54z"/>
+  <path fill="url(#screen)" opacity=".36" d="M702 0h258v92H555z"/>
+  <path d="M0 0h36v92H0z" fill="#242a32"/>
+  <path d="M644 0 497 92M897 22h26m-13-13v26M739 61h184m-43-13 43 13-43 13" fill="none" stroke="#242a32" stroke-width="1.7"/>
 </svg>
