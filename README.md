@@ -42,7 +42,7 @@ Rhythm-based gameplay, music and interactive audio.
 
 I use generative AI in both my technical and creative projects. I see it as a tool to complement human abilities, never replace them.
 
-For independent creators and small teams, where time and resources are always limited, these tools can free up time to experiment, develop new skills and focus on the parts of a project we're genuinely passionate about.
+For independent or non-professional creators and small teams, where time and resources are always limited, these tools can free up time to experiment, develop new skills and focus on the parts of a project we're genuinely passionate about.
 
 I don't believe that working with AI means settling for lower quality. Human talent, artistic judgment and technical understanding are essential. You will always need the right people and a clear creative vision, but these tools can help us take on projects that would otherwise be out of reach.
 
