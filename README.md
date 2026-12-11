@@ -30,13 +30,13 @@ I believe video games, like any other art form, are richer when we share them an
 
 ![Abstract cover with a checkerboard turning into a red diagonal](assets/turn-over.svg)
 
-Chess-inspired tactical strategy, game systems and AI opponents.
+Chess-inspired tactical strategy.
 
 ### [Rhythm Hero](https://github.com/diegosdlc/rhythm-hero)
 
 ![Abstract cover with red and cream pulses over a dark field](assets/rhythm-hero.svg)
 
-Rhythm-based gameplay, music and interactive audio.
+Rhythm-based gameplay, with a little twist.
 
 ## 03 / My view on AI
 
